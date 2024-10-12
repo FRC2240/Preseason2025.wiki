@@ -7,7 +7,7 @@
 
 # Steps
 1. First, set the robot on top of a cart so it can't move.
-2. Align the modules on each side with **GDB**. The gears should be facing **LEFT**.
+2. Align the modules on each side with **GDB**. The gears should be facing **RIGHT**.
 3. For each **CANCoder**, follow these steps:
     1. In **Phoenix Tuner X**, go to `Config` > `Magnet Configs` and set the `Magnet Offset` to `0`.
     2. Flash the config.
